@@ -1,0 +1,54 @@
+{
+  "Hero": {
+    "title": "The Authentic Iraqi Dolma",
+    "subtitle": "A grandmother's secret recipe.",
+    "cta": "Get Recipe"
+  },
+  "Pricing": {
+    "title": "Choose Your Plan",
+    "subtitle": "Start your journey to mastering Iraqi Dolma today.",
+    "plan1": {
+      "name": "Recipe PDF",
+      "desc": "Perfect for experienced cooks.",
+      "feature1": "Digital PDF Recipe",
+      "feature2": "Lifetime Access",
+      "btn": "Buy for $9"
+    },
+    "plan2": {
+      "badge": "BEST VALUE",
+      "name": "Masterclass Video",
+      "desc": "Step-by-step video guide for beginners.",
+      "feature1": "Everything in PDF Plan",
+      "feature2": "45-min HD Video Guide",
+      "feature3": "Grandma's Secret Tips",
+      "btn": "Buy for $19"
+    }
+  },
+  "Checkout": {
+    "title": "Complete Your Order",
+    "summary": "Order Summary",
+    "total": "Total due",
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "Where should we send the recipe?",
+    "payBtn": "Pay Securely",
+    "back": "Back to plans"
+  },
+  "Dashboard": {
+    "welcome": "Welcome back, Chef!",
+    "myProducts": "My Kitchen",
+    "downloadBtn": "Download PDF Recipe",
+    "watchBtn": "Watch Masterclass",
+    "locked": "Locked (Upgrade Plan)",
+    "videoTitle": "Grandma's Secret Technique",
+    "pdfTitle": "The Authentic Written Recipe"
+  },
+  "Auth": {
+    "title": "Welcome Back",
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "you@example.com",
+    "btn": "Send Magic Link",
+    "loading": "Sending...",
+    "sent": "Check your email for the login link!",
+    "note": "We use passwordless login for better security."
+  }
+}
